@@ -1,0 +1,54 @@
+{
+  "first_five_minutes_excluded": {
+    "pooled_correlations": {
+      "FOMC_Before": 0.09409531062600482,
+      "FOMC_Statement": 0.4519206291201805,
+      "PriorWeek_Before": 0.1399631782696538,
+      "PriorWeek_Statement": 0.004140596768429192
+    },
+    "difference_in_changes": 0.49364789999540026,
+    "bootstrap_95": [
+      -0.08190981845768731,
+      0.9595559878370794
+    ],
+    "n_per_window": 120
+  },
+  "individual_meetings": {
+    "fomc_median_within_day_change": 0.74215859172022,
+    "fomc_count_increased": 21,
+    "control_count_increased": 15,
+    "median_matched_difference_of_changes": 0.5394423748595234,
+    "median_matched_difference_bootstrap_95": [
+      0.27123099096416137,
+      0.9527614190671997
+    ]
+  },
+  "local_ratio_break_tests": {
+    "FOMC": {
+      "tests": 16,
+      "unadjusted_p_lt_0_05": 3,
+      "bonferroni_p_lt_0_05": 1,
+      "median_abs_level_shift_bp": 1.035086440958139
+    },
+    "PriorWeek": {
+      "tests": 16,
+      "unadjusted_p_lt_0_05": 6,
+      "bonferroni_p_lt_0_05": 5,
+      "median_abs_level_shift_bp": 1.3517123912458828
+    }
+  },
+  "gold_matched_difference_of_changes": {
+    "median_paired_difference_in_changes_bp": 0.21658161122115638,
+    "bootstrap_95_bp": [
+      -0.5985300423375413,
+      0.5162802580066839
+    ],
+    "positive_count": 9
+  },
+  "fixed_training_trend_out_of_sample": {
+    "training_trend_bp_per_day": -0.06000037962361048,
+    "out_of_sample_mean_residual_bp": 0.1201572303515463,
+    "out_of_sample_residual_sd_bp": 2.38207385161418,
+    "frozen_trend_residual_adf_p": 0.0
+  }
+}

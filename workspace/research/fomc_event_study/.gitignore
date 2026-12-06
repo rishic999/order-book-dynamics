@@ -1,0 +1,5 @@
+# Raw SIP data and event-level price changes remain local unless redistribution is authorized.
+data/
+results/five_minute_returns.csv
+results/gold_pair_hedged_changes.csv
+__pycache__/
